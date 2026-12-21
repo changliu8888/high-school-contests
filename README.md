@@ -1,5 +1,6 @@
 # high-school-contests
 List of US high school contests in areas of Math, coding, AI, music, and research.  A summery of common recurring deadline is provided.
+The source list is at https://www.stembay.org/post/list-of-competitions-by-chang-liu 
 
 | Period / Window | Deadlines & Event Windows | Categories Included | Notes |
 | --- | --- | --- | --- |
